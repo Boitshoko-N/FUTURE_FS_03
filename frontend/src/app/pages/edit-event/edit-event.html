@@ -1,0 +1,20 @@
+<h2>Edit Event</h2>
+
+<form (ngSubmit)="updateEvent()">
+
+  <label>Title:</label>
+  <input type="text" [(ngModel)]="event.eventTitle" name="eventTitle" required />
+
+  <label>Description:</label>
+  <input type="text" [(ngModel)]="event.description" name="description" required />
+
+  <label>Location:</label>
+  <input type="text" [(ngModel)]="event.location" name="location" required />
+
+  <label>Price:</label>
+  <input type="number" [(ngModel)]="event.price" name="price" required />
+
+  <button type="submit">Update</button>
+  <button type="button" (click)="cancel()">Cancel</button>
+
+</form>
